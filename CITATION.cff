@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these tables, please cite them as below."
+type: dataset
+title: "Indoor water leaks in US homes, 2015 to 2023: estimates for 20 metropolitan areas"
+authors:
+  - name: "DeKalb Water Damage Restoration"
+    website: "https://waterdamagedekalbga.com"
+date-released: 2026-12-26
+version: "1.0.0"
+license: CC-BY-4.0
+url: "https://waterdamagedekalbga.com/guides/atlanta-home-water-leak-statistics"
+keywords:
+  - water leaks
+  - housing quality
+  - American Housing Survey
+  - plumbing

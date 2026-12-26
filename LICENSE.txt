@@ -1,0 +1,9 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright 2026 Canton Water Damage Repair
+
+The tables and text in this repository are licensed under CC BY 4.0.
+Summary: https://creativecommons.org/licenses/by/4.0/
+Full license: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The underlying estimates are public data from the US Census Bureau.
